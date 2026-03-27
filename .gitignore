@@ -1,0 +1,12 @@
+# Patch artifacts
+*.rej
+*.orig
+
+# Object files
+*.o
+
+# Config
+config.h
+
+# Binary
+st
